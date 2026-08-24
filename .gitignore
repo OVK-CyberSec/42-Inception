@@ -1,0 +1,6 @@
+# Secrets — never commit
+secrets/
+srcs/.env
+
+# Docker generated
+*.log
